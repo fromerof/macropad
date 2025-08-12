@@ -1,0 +1,10 @@
+"""
+version 1 - app/audio pc controller
+
+components:
+- usb c
+- resistors
+- rotary encoder
+- esp32
+- mechanical keyswitch (for now)
+"""
